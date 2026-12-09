@@ -29,3 +29,8 @@ También proporcionó una estructura HTML para organizar las preguntas y sus res
 
 
 Estas dos estiquetas si las había visto para el menú desplegable sin necesidad de JavaScrip, pero no sabía como implementarlas para otra funcionalida, como esta de las preguntas. 
+
+Prompt 04 Implementación de la sección de testimonios y carrusel
+Solicité orientación para estructurar la sección de testimonios, organizar las tarjetas. También consulté cómo conseguir el comportamiento de navegación del carrusel respetando la restricción de no utilizar JavaScript.
+
+La IA aclaró que los enlaces utilizados inicialmente solo permitían navegar hacia la misma sección y que, por tanto, no constituían un carrusel funcional.

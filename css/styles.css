@@ -572,3 +572,131 @@ footer {
     height: 1.5rem;
     display: block;
 }
+
+
+
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+@media (max-width: 913px) {
+
+    
+    .header {
+        height: auto;
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .header img {
+        max-width: 180px;
+        height: auto;
+    }
+
+    .header nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.75rem;
+        padding: 0;
+    }
+
+    .header nav li {
+        margin-right: 0;
+    }
+    
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .hero p {
+        width: 100%;
+    }
+
+    
+    .aboutUs {
+        grid-template-columns: 1fr;
+        margin: 0;
+        gap: 2rem;
+    }
+
+    .aboutUs-text {
+        max-width: 100%;
+    }
+
+    .aboutUs-image img {
+        width: 100%;
+    }
+
+    
+    .howItWorks {
+        grid-template-columns: 1fr;
+    }
+
+    .howItWorks-text {
+        max-width: 100%;
+    }
+
+   
+    footer {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1.5rem;
+    }
+
+    .footer-links ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+
+
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    .hero {
+        padding: 3rem 1rem;
+    }
+
+    .hero-forms {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .hero-forms input[type="email"] {
+        width: 100%;
+    }
+
+    .aboutUs {
+        padding: 2rem 1rem;
+    }
+
+    .howItWorks {
+        padding: 2rem 1rem;
+    }
+
+    footer {
+        flex-direction: column;
+        padding: 2rem 1rem;
+    }
+
+    .footer-links ul {
+        flex-direction: column;
+        align-items: center;
+    }
+}

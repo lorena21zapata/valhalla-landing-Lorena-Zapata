@@ -8,7 +8,7 @@ Cohorte 8 Plus
 Enlaces
 Repositorio https://github.com/lorena21zapata/valhalla-landing-Lorena-Zapata.git
 
-Github Pages 
+Github Pages https://lorena21zapata.github.io/valhalla-landing-Lorena-Zapata/
 
 
 Capturas del proyecto
